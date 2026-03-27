@@ -3,6 +3,7 @@ import logoAltimetrikCollider from '../static/img/logos/logo-altimetrikcollider.
 import logoAmbassador from '../static/img/logos/logo-ambassador.png';
 import logoAssemblerLabs from '../static/img/logos/logo-assembler-labs.png';
 import logoAutobooks from '../static/img/logos/logo-autobooks.svg';
+import logoAxiosware from '../static/img/logos/logo-axiosware.png';
 import logoBackstage from '../static/img/logos/logo-backstagecapital.png';
 import logoBamboo from '../static/img/logos/logo-bamboo.jpg';
 import logoBenzinga from '../static/img/logos/logo-benzinga.png';
@@ -91,6 +92,13 @@ export const ORGANIZATIONS = [
     location: "Detroit, MI",
     website: "http://autobooks.co",
     name: "Autobooks",
+    type: ORG_TYPES.STARTUP,
+  },
+  {
+    logo: logoAxiosware,
+    location: "Detroit, MI",
+    website: "https://axiosware.com",
+    name: "Axiosware",
     type: ORG_TYPES.STARTUP,
   },
   {
